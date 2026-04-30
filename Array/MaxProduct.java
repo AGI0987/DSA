@@ -2,8 +2,6 @@
         Given an integer array, find a maximum product of a triplet in the array.
 */
 
-import java.util.Arrays;
-
 public class MaxProduct {
     public static int maxProduct(int arr[]){
         int max=Integer.MIN_VALUE;
